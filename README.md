@@ -101,10 +101,8 @@ Contributions are welcome! To contribute:
 4. Push to your branch (`git push origin feature-name`).
 5. Open a pull request.
 
-## Initial Contributers:
-1. [Pritam Pani](https://github.com/pritampani)
-2. [Saquib Khan](https://github.com/saquib5005)
-3. [Swadesmita Sahoo](https://github.com/Swadesmita)
+## Initial Contributer:
+1. Varsha Kumari
    
 
 ## Acknowledgements
